@@ -87,6 +87,7 @@ Made with Electron.
 - [Mattermost](https://github.com/mattermost/desktop) - Mattermost client.
 - [Crypter](https://github.com/HR/Crypter) - Secure encryption client.
 - [Wiretap](https://github.com/aixisstudio/Wiretap) - Network monitor and application firewall that correlates outbound traffic with user presence.
+- [Wiretap](https://github.com/aixisstudio/Wiretap) - Network monitor and application firewall that correlates outbound traffic with user presence.
 - [YakYak](https://github.com/yakyak/yakyak) - Unofficial Google Hangouts app.
 - [Museeks](https://github.com/KeitIG/museeks) - Music player.
 - [Sabaki](https://github.com/SabakiHQ/Sabaki) - Go/Baduk/Weiqi board.
